@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useRef, useState, useEffect } from "react";
+import { useRouter } from "next/navigation";
 
 import Image from "next/image";
 
@@ -23,6 +24,7 @@ const specialities: Speciality[] = [
 ];
 
 export default function TrainersBySpeciality() {
+    const router = useRouter();
     const scrollContainerRef = useRef<HTMLDivElement>(null);
     const [scrollProgress, setScrollProgress] = useState(0);
 
@@ -84,8 +86,9 @@ export default function TrainersBySpeciality() {
                         <div
                             key={item.id}
                             className="relative w-[40vw] h-[40vw] md:w-[300px] md:h-[270px] bg-gray-600 rounded-3xl overflow-hidden flex-shrink-0 snap-center group cursor-pointer"
+                            onClick={() => router.push(`/profiles`)}
                         >
-                            {/* Background Image */}
+                            
                             <div className="absolute inset-0 bg-gray-500 group-hover:bg-gray-400 transition-colors duration-300">
                                 <Image
                                     src={item.image}
@@ -95,10 +98,10 @@ export default function TrainersBySpeciality() {
                                 />
                             </div>
 
-                            {/* Overlay */}
+                           
                             <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors"></div>
 
-                            {/* Title */}
+                      
                             <div className="absolute inset-0 flex items-center justify-center p-2 md:p-4">
                                 <h3 className="text-sm md:text-2xl font-black text-center uppercase tracking-wide drop-shadow-lg text-white">
                                     {item.title}

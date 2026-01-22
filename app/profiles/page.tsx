@@ -3,12 +3,12 @@
 import React from "react";
 import TrainerCard from "../components/TrainerCard";
 import Link from "next/link";
-// @ts-ignore
+
 import { searchCoaches } from "../../services/api";
-// @ts-ignore
+
 import { getCoordinates } from "../../services/geocoding";
 
-// Mock Data
+
 const trainers = [
     { id: 1, name: "Elevatte Fitness Studio", location: "Mumbai, India", image: "/Hero.png", studioName: "Elevatte Fitness Studio" },
     { id: 2, name: "Priyanka V", location: "Bangalore, India", image: "/Hero.png" },
@@ -70,16 +70,16 @@ export default function Profiles() {
                 return;
             }
 
-            // Save for later
+           
             if (searchCoordinates) {
                 setLastCoordinates(searchCoordinates);
             }
 
-            // Fetch new list based on coordinates and radius
+        
             const coaches = await searchCoaches(searchCoordinates!, Number(radius));
             setAllCoaches(coaches);
 
-            // Client-side filter by name
+            
             let filtered = coaches;
             if (searchTerm) {
                 const lowerTerm = searchTerm.toLowerCase();
@@ -89,7 +89,7 @@ export default function Profiles() {
             }
 
             setDisplayedCoaches(filtered);
-            setVisibleCount(18); // Reset pagination on new search
+            setVisibleCount(18); 
 
         } catch (error) {
             console.error("Search failed", error);
@@ -110,7 +110,7 @@ export default function Profiles() {
                     setAllCoaches(coaches);
                     setDisplayedCoaches(coaches);
                     setSearchTerm("");
-                    setVisibleCount(18); // Reset pagination
+                    setVisibleCount(18); 
                 } catch (error) {
                     console.error("Error fetching near me", error);
                 } finally {
@@ -128,14 +128,14 @@ export default function Profiles() {
 
     return (
         <div className="bg-[#E5E5E5] min-h-screen font-poppins">
-            {/* Search Header */}
+           
             <div className="bg-black text-white p-4">
                 <div className="container mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
                     <div className="hidden md:block text-gray-500 text-sm">
-                        {/* Body [headerSpacer] */}
+                        
                     </div>
 
-                    {/* Search Inputs */}
+                   
                     <div className="flex flex-col md:flex-row gap-2 w-full md:w-auto items-center">
                         <div className="flex items-center bg-[#1A1A1A] rounded overflow-hidden border border-[#333]">
                             <span className="px-3 text-sm font-bold text-white">Find</span>
@@ -189,7 +189,6 @@ export default function Profiles() {
                 </div>
             </div>
 
-            {/* Main Grid Content */}
             <main className="container mx-auto py-12 px-4">
                 {loading ? (
                     <div className="text-center text-gray-500">Loading trainers...</div>
@@ -212,7 +211,7 @@ export default function Profiles() {
                     </div>
                 )}
 
-                {/* Load More Button - Logic for pagination can be added later */}
+        
                 {!loading && displayedCoaches.length > visibleCount && (
                     <div className="flex justify-center mt-16">
                         <button

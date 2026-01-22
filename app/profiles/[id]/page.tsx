@@ -34,7 +34,7 @@ export default function ProfileDetails({ params }: { params: Promise<{ id: strin
         return <div className="p-10 text-center text-white">Trainer not found</div>;
     }
 
-    // Extended mock data for the demo view
+  
     const extendedTrainerByData = {
         ...trainer,
         roles: ["Celebrity Lifestyle Coach", "IFBB Pro", "International Mens Physique Athlete"],
@@ -46,10 +46,10 @@ export default function ProfileDetails({ params }: { params: Promise<{ id: strin
 
     return (
         <div className="font-poppins">
-            {/* Search Header (Reused from Profiles Listing) */}
+            
             <div className="bg-black text-white p-4">
                 <div className="mx-auto flex flex-col md:flex-row items-center justify-end gap-4 px-10">
-                    {/* Search Inputs */}
+                   
                     <div className="flex flex-col md:flex-row gap-2 w-full md:w-auto items-center">
                         <div className="flex items-center bg-[#1A1A1A] rounded overflow-hidden border border-[#333]">
                             <span className="px-3 text-sm font-bold text-white">Find</span>
@@ -78,10 +78,10 @@ export default function ProfileDetails({ params }: { params: Promise<{ id: strin
                 </div>
             </div>
 
-            {/* Profile Header Section */}
+           
             <div className="bg-[#E5E5E5] py-12 px-24">
                 <div className="mx-auto px-10 flex flex-col md:flex-row items-center gap-8 md:gap-12">
-                    {/* Circular Image */}
+                    
                     <div className="w-40 h-40 md:w-56 md:h-56 rounded-full overflow-hidden relative flex-shrink-0 shadow-xl">
                         <Image
                             src={trainer.image}
@@ -91,7 +91,7 @@ export default function ProfileDetails({ params }: { params: Promise<{ id: strin
                         />
                     </div>
 
-                    {/* Profile Info */}
+                   
                     <div className="text-center md:text-left">
                         <h1 className="text-3xl md:text-[28px] font-bold mb-4 text-black">{trainer.name}</h1>
                         <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 text-[14px] font-medium text-gray-700">
@@ -112,12 +112,12 @@ export default function ProfileDetails({ params }: { params: Promise<{ id: strin
 
 
 
-            {/* Products Section */}
+            
             <div className=" pb-12 px-24 pt-10 bg-white">
                 <h2 className="text-3xl font-bold mb-6 text-black">Products</h2>
 
                 <div className="bg-[#F0F0F0] rounded-xl p-12 flex flex-col items-center justify-center min-h-[300px]">
-                    {/* Empty State Card Placeholders */}
+               
                     <div className="flex items-center gap-4 bg-white p-4 rounded-lg shadow-sm mb-6 opacity-40 max-w-sm w-full">
                         <div className="w-20 h-20 bg-gray-200 rounded-md flex-shrink-0"></div>
                         <div className="flex flex-col gap-2 w-full">
@@ -132,10 +132,10 @@ export default function ProfileDetails({ params }: { params: Promise<{ id: strin
                     </p>
                 </div>
             </div>
-            {/* About Section */}
+            
             <div className="py-32 px-24 bg-[#E5E5E5]">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                    {/* Left Column: Bio */}
+                    
                     <div>
                         <h2 className="text-3xl font-bold mb-6 text-black">About {trainer.name.split(" ")[0]}</h2>
                         <div className="text-gray-800 text-lg mb-8 space-y-2">
@@ -152,7 +152,7 @@ export default function ProfileDetails({ params }: { params: Promise<{ id: strin
                         </div>
 
                         <div className="flex gap-4">
-                            {/* Instagram Icon */}
+                            
                             <a href={extendedTrainerByData.socials.instagram} className="bg-white p-3 rounded-full shadow-sm hover:bg-gray-50 transition-colors border border-gray-200 flex items-center justify-center w-12 h-12">
                                 <svg viewBox="0 0 448 512" fill="currentColor" className="w-5 h-5 text-gray-700">
                                     <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.9 0-184.9zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z" />
@@ -161,15 +161,15 @@ export default function ProfileDetails({ params }: { params: Promise<{ id: strin
                         </div>
                     </div>
 
-                    {/* Right Column: Details */}
+                    
                     <div className="space-y-8">
-                        {/* Certifications */}
+                        
                         <div>
                             <h3 className="text-sm font-bold text-gray-400 uppercase tracking-wide mb-3">CERTIFICATIONS</h3>
                             <p className="text-gray-800 text-sm">This user has not added any certifications yet.</p>
                         </div>
 
-                        {/* Services */}
+                        
                         <div>
                             <h3 className="text-sm font-bold text-gray-400 uppercase tracking-wide mb-3">SERVICES</h3>
                             <div className="flex flex-wrap gap-3">
@@ -184,7 +184,7 @@ export default function ProfileDetails({ params }: { params: Promise<{ id: strin
                             </div>
                         </div>
 
-                        {/* Location */}
+                        
                         <div>
                             <h3 className="text-sm font-bold text-gray-400 uppercase tracking-wide mb-3">LOCATION</h3>
                             <p className="text-xl font-medium text-black">
@@ -196,7 +196,7 @@ export default function ProfileDetails({ params }: { params: Promise<{ id: strin
                 </div>
             </div>
 
-            {/* Photos Section */}
+            
             <div className="py-12 px-32">
                 <h2 className="text-3xl font-bold mb-6 text-black">Photos</h2>
 
@@ -215,7 +215,7 @@ export default function ProfileDetails({ params }: { params: Promise<{ id: strin
                 </div>
             </div>
 
-            {/* Posts Section */}
+                    
             <div className="mx-auto py-12 px-24 bg-[#E5E5E5]">
                 <h2 className="text-3xl font-bold mb-6 text-black">{trainer.name.split(" ")[0]}&apos;s Posts</h2>
 

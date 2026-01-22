@@ -1,4 +1,4 @@
-// Geocoding service using OpenStreetMap Nominatim API
+
 export const getCoordinates = async (address) => {
     if (!address) return null;
 
@@ -12,8 +12,6 @@ export const getCoordinates = async (address) => {
         const data = await response.json();
 
         if (data && data.length > 0) {
-            // Nominatim returns lat/lon as strings, and in lat/lon order.
-            // Our app expects [lon, lat] (GeoJSON format)
             const lat = parseFloat(data[0].lat);
             const lon = parseFloat(data[0].lon);
             return [lon, lat];
@@ -36,7 +34,6 @@ export const getCityName = async (lat, lon) => {
 
         const data = await response.json();
 
-        // Extract city/town/village from address
         const address = data.address;
         const city = address.city || address.town || address.village || address.suburb || "Unknown Location";
 

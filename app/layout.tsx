@@ -25,7 +25,6 @@ export default function RootLayout({
       <body
         className={`${poppins.variable} antialiased font-sans`}
       >
-        <Navbar />
         {children}
         <Footer />
       </body>

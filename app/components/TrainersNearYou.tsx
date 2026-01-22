@@ -44,7 +44,7 @@ export default function TrainersNearYou() {
                 backgroundPosition: "center",
             }}
         >
-            {/* Content Container */}
+            
             <div className="mx-auto ">
                 <div className="flex justify-between items-center mb-12">
                     <h2 className="text-3xl md:text-5xl font-bold text-black">
@@ -60,11 +60,11 @@ export default function TrainersNearYou() {
                     </div>
                 </div>
 
-                {/* Trainers List - Scrollable on mobile, flex on desktop */}
+                
                 <div ref={scrollContainerRef} className="flex overflow-x-auto md:gap-8 gap-2 pb-8 md:justify-between scrollbar-hide snap-x" style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}>
                     {trainers.map((trainer) => (
                         <div key={trainer.id} className="flex flex-col items-center min-w-[160px] snap-center">
-                            {/* Avatar */}
+                            
                             <div className="relative w-32 h-32 md:w-36 md:h-36 rounded-full overflow-hidden border-4 border-[#67BC2A] mb-6">
                                 <Image
                                     src={trainer.image}
@@ -74,12 +74,12 @@ export default function TrainersNearYou() {
                                 />
                             </div>
 
-                            {/* Name */}
+                         
                             <h3 className="text-[#6E7073] font-extrabold text-center uppercase text-lg md:text-xl mb-1 tracking-wider">
                                 {trainer.name}
                             </h3>
 
-                            {/* Speciality */}
+                            
                             <p className="text-black text-xs text-center max-w-[120px] leading-tight">
                                 {trainer.speciality}
                             </p>
@@ -87,7 +87,7 @@ export default function TrainersNearYou() {
                     ))}
                 </div>
 
-                {/* Browse Button */}
+                
                 <div className="flex justify-center">
                     <button className="bg-[#67BC2A] hover:bg-lime-600 text-black font-bold py-4 px-12 rounded-md shadow-lg transition-colors text-lg">
                         Browse trainers

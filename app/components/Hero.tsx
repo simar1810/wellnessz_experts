@@ -12,9 +12,9 @@ export default function Hero() {
     return (
         <>
             <div className="flex flex-col md:flex-row w-full min-h-[600px] bg-black text-white">
-                {/* Left Column: Image & Overlays */}
+                
                 <div className="w-full md:w-1/2 relative bg-gray-200 min-h-[400px] md:min-h-full">
-                    {/* Main Image */}
+                    
                     <Image
                         src="/Hero.png"
                         alt="Hero Image"
@@ -49,27 +49,27 @@ export default function Hero() {
                 </div>
             </div>
 
-            {/* Stats Section */}
+            
             <div className="bg-gray-200 py-16 px-6">
                 <div className="mx-auto text-center">
                     <h2 className="text-3xl md:text-4xl font-bold mb-14 text-black">Join the movement</h2>
                     <div className='flex mx-auto item-center justify-center'>
                         <div className="flex flex-col md:flex-row md:gap-24 gap-8 items-center">
-                            {/* Stat Card 1 */}
+                            
                             <div className="bg-black text-white p-10 rounded-3xl flex flex-col items-center justify-center h-[256px] w-[256px]">
                                 <span className="text-6xl font-extrabold text-[#67BC2A] mb-2">1.6M+</span>
                                 <p className="font-semibold text-center">
                                     clients using Wellnessz
                                 </p>
                             </div>
-                            {/* Stat Card 2 */}
+                            
                             <div className="bg-black text-white p-10 rounded-3xl flex flex-col items-center justify-center h-[256px] w-[256px]">
                                 <span className="text-6xl font-extrabold text-[#67BC2A] mb-2">1.4M+</span>
                                 <p className="font-semibold text-center">
                                     programs sold through Wellnessz
                                 </p>
                             </div>
-                            {/* Stat Card 3 */}
+                            
                             <div className="bg-black text-white p-10 rounded-3xl flex flex-col items-center justify-center h-[256px] w-[256px]">
                                 <span className="text-6xl font-extrabold text-[#67BC2A] mb-2">400K+</span>
                                 <p className="font-semibold text-center">

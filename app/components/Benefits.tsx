@@ -2,14 +2,16 @@
 
 import React from "react";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 
 export default function Benefits() {
+    const router = useRouter();
     return (
         <section className="bg-white text-black font-poppins md:pt-22 pt-6">
             <h1 className="md:text-[42px] text-[24px] font-bold text-center">Where coaches and clients come together</h1>
-            {/* Benefits for Clients */}
+           
             <div className="flex flex-col-reverse md:flex-row items-center md:py-16 py-6 px-4 md:px-32 gap-12">
-                {/* Text Content */}
+                
                 <div className="md:w-1/2 flex flex-col items-start text-left md:px-16">
                     <div className="border border-black px-4 py-2 rounded-md mb-6 inline-block">
                         <span className="font-semibold text-sm">Benefits for clients</span>
@@ -20,12 +22,13 @@ export default function Benefits() {
                     <p className="text-gray-600 text-[16px] mb-8 leading-relaxed">
                         Browse thousands of fitness professionals around the world. View their certifications, explore their specialities, check out their social media, and more. Purchase pre-made fitness and nutrition programs or sign-up for their services in seconds.
                     </p>
-                    <button className="bg-[#67BC2A] hover:bg-lime-600 text-black font-bold py-4 px-12 rounded-md shadow-lg transition-colors text-lg">
+                    <button className="bg-[#67BC2A] hover:bg-lime-600 text-black font-bold py-4 px-12 rounded-md shadow-lg transition-colors text-lg"
+                    onClick={() => router.push(`/profiles`)}>
                         Browse trainers
                     </button>
                 </div>
 
-                {/* Image */}
+               
                 <div className="md:w-1/2 relative w-full h-[300px] md:h-[500px]">
                     <Image
                         src="/first.png"
@@ -36,9 +39,9 @@ export default function Benefits() {
                 </div>
             </div>
 
-            {/* Benefits for Coaches */}
+            
             <div className="flex flex-col-reverse md:flex-row-reverse items-center py-16 px-4 md:px-32 gap-12 bg-white">
-                {/* Text Content */}
+                
                 <div className="md:w-1/2 flex flex-col items-start text-left md:px-16">
                     <div className="border border-black px-4 py-2 rounded-md mb-6 inline-block">
                         <span className="font-semibold text-sm">Benefits for coaches</span>
@@ -63,7 +66,7 @@ export default function Benefits() {
                     </div>
                 </div>
 
-                {/* Image */}
+                
                 <div className="md:w-1/2 relative w-full h-[300px] md:h-[500px]">
                     <Image
                         src="/second.png"

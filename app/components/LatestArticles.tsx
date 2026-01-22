@@ -19,8 +19,8 @@ const articles: Article[] = [
         title: "Herbs and Nutrition for Women's Vitality",
         description: "In our fast-paced world, many women find themselves running on empty, reaching for quick fixes...",
         author: "Taffy Chinyanga",
-        date: "3 Oct 2025", // Future date as per design reference
-        image: "/Hero.png", // Placeholder
+        date: "3 Oct 2025", 
+        image: "/Hero.png", 
         featured: true,
     },
     {
@@ -29,7 +29,7 @@ const articles: Article[] = [
         description: "In our fast-paced world...",
         author: "Taffy Chinyanga",
         date: "3 Oct 2025",
-        image: "/Hero.png", // Placeholder
+        image: "/Hero.png", 
     },
     {
         id: 3,
@@ -37,7 +37,7 @@ const articles: Article[] = [
         description: "In our fast-paced world...",
         author: "Taffy Chinyanga",
         date: "3 Oct 2025",
-        image: "/Hero.png", // Placeholder
+        image: "/Hero.png", 
     },
     {
         id: 4,
@@ -45,7 +45,7 @@ const articles: Article[] = [
         description: "In our fast-paced world...",
         author: "Taffy Chinyanga",
         date: "3 Oct 2025",
-        image: "/Hero.png", // Placeholder
+        image: "/Hero.png", 
     },
 ];
 
@@ -55,7 +55,7 @@ export default function LatestArticles() {
 
     return (
         <section className="bg-[#67BC2A] py-16 px-4 md:px-32 font-poppins text-white">
-            {/* Header */}
+            
             <div className="flex justify-between items-center mb-8">
                 <h2 className="text-3xl md:text-5xl font-bold">
                     Latest Articles
@@ -65,22 +65,22 @@ export default function LatestArticles() {
                 </button>
             </div>
 
-            {/* Content Grid */}
+            
             <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 h-auto lg:h-[500px]">
-                {/* Featured Article (Left) */}
+                
                 {featuredArticle && (
                     <div className="relative rounded-3xl overflow-hidden h-full min-h-[217px] border border-transparent hover:border-white/20 transition-all cursor-pointer group shadow-xl col-span-3">
-                        {/* Background Image */}
+                        
                         <Image
                             src={featuredArticle.image}
                             alt={featuredArticle.title}
                             fill
                             className="object-cover group-hover:scale-105 transition-transform duration-500 h-[458px]"
                         />
-                        {/* Overlay Gradient */}
+                        
                         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
 
-                        {/* Content */}
+                        
                         <div className="absolute bottom-0 left-0 md:p-8 p-2 w-full">
                             <p className="text-sm font-semibold md:mb-2 opacity-90">{featuredArticle.date}</p>
                             <h3 className="text-lg md:text-4xl font-bold md:mb-4 leading-tight text-[#67BC2A]">
@@ -90,7 +90,7 @@ export default function LatestArticles() {
                                 {featuredArticle.description}
                             </p>
 
-                            {/* Author */}
+                            
                             <div className="flex items-center gap-3">
                                 <div className="md:w-10 w-6 md:h-10 h-6 rounded-full bg-gray-300 relative overflow-hidden border-2 border-white">
                                     <Image src="/Hero.png" alt={featuredArticle.author} fill className="object-cover" />
@@ -101,12 +101,12 @@ export default function LatestArticles() {
                     </div>
                 )}
 
-                {/* Recent Articles List (Right) */}
+                
                 <div className="flex flex-col gap-4 h-full">
                     {recentArticles.map((article) => (
                         <div key={article.id} className="relative flex-1 rounded-2xl overflow-hidden bg-black/20 hover:bg-black/30 transition-colors cursor-pointer group flex">
-                            {/* Background Image (Covering the whole card with overlay?) --> The design looks like small cards with backgrounds. */}
-                            {/* Actually design shows horizontal cards or just stacked small cards with bg image. Let's make them have bg image too. */}
+                            
+                            
                             <div className="absolute inset-0">
                                 <Image
                                     src={article.image}

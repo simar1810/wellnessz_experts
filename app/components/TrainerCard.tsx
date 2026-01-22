@@ -13,7 +13,7 @@ interface TrainerCardProps {
 export default function TrainerCard({ name, location, image, studioName }: TrainerCardProps) {
     return (
         <div className="relative group cursor-pointer overflow-hidden shadow-lg md:h-[200px] h-[125px] w-full bg-gray-200">
-            {/* Image */}
+            
             <div className="absolute inset-0">
                 <Image
                     src={image}
@@ -23,10 +23,10 @@ export default function TrainerCard({ name, location, image, studioName }: Train
                 />
             </div>
 
-            {/* Gradient Overlay */}
+      
             <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
 
-            {/* Content Bottom */}
+            
             <div className="absolute bottom-0 left-0 w-full md:p-2 p-1 text-white bg-black/50">
                 <h3 className="md:text-sm text-[8px] font-bold leading-tight">
                     {name}
